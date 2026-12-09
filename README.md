@@ -1,41 +1,36 @@
-# HTML Hello
+# Guns N’ Roses — sitio tributo editorial
 
-The most basic boilerplate for any 4Geeks Academy student, start your very first website from scratch.
+Landing académica en español, construida únicamente con HTML semántico y CSS para un proyecto de 4Geeks. Es un tributo no oficial: no está afiliado, patrocinado ni aprobado por Guns N’ Roses.
 
-> There is a video tutorial on [how to use this template to create your very first website here](https://youtu.be/dfbDCMu_p-0).
+## Vista previa en Codespaces
 
-## What to do next?
-
-Create an `index.html` file with the [basic HTML structure](http://4geeks.com/lesson/what-is-html-learn-html#page-structure) and see it live by running a web-server using the following command:
+Desde la raíz del repositorio, inicia el servidor estático de Python (no requiere Flask ni instalar dependencias):
 
 ```bash
-$ pip3 install flask && python3 server.py
+python3 -m http.server 8000 --bind 0.0.0.0
 ```
 
-- You can create as many HTML files as you want.
-- You can also create CSS files and import them into your website using a `<link>` tag placed between the `<head></head>` tags, like this:
+En Codespaces, abre la pestaña **Puertos** del panel inferior, busca o añade el puerto **8000** y usa **Abrir en el navegador**. Alternativamente, visita `http://localhost:8000` si el reenvío local está disponible. Para finalizar el servidor, usa `Ctrl+C` en su terminal.
 
-```html
-<head>
-  ...
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
+## Contenido y fuentes
 
-- If you want to use Tailwind CSS, add it optionally via the official Tailwind CSS v4 CDN inside the same `<head>`:
+- La historia, el ingreso al Rock & Roll Hall of Fame en 2012, la descripción general de su sonido y la formación clásica se contrastaron con la ficha del [Rock & Roll Hall of Fame](https://rockhall.com/inductees/guns-n-roses/).
+- Los conciertos del **11 de diciembre de 2026** (Marvel Stadium, Melbourne), **14 de diciembre de 2026** (Engie Stadium, Sídney) y **17 de diciembre de 2026** (Eden Park, Auckland) aparecen en la [agenda oficial](https://www.gunsnroses.com/pages/tour), consultada y contrastada con los registros de evento el **9 de diciembre de 2026**. Las fechas y disponibilidad pueden cambiar; confirma los detalles en la fuente oficial.
+- La fecha de fundación de 1985 se incluye en los datos estructurados y se basa en la cronología de la banda publicada por Rock Hall.
 
-```html
-<head>
-  ...
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
+## Imágenes y créditos
 
-### Contributors
+No se utilizan fotografías, portadas de álbumes ni imágenes externas. La composición hero y las ilustraciones de discos son formas CSS originales; por tanto, no hay créditos de imágenes ni licencias de terceros que documentar. Las fuentes tipográficas se solicitan desde Google Fonts (Barlow Condensed, DM Sans y Playfair Display); se incluyen alternativas de sistema en CSS.
 
-This template was built as part of the [Full Stack Developer course](https://4geeksacademy.com/us/coding-bootcamps/part-time-full-stack-developer) at [4Geeks Academy Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp) by [Alejandro Sanchez](https://twitter.com/alesanchezr) and [many other contributors](https://github.com/4GeeksAcademy/html-hello/graphs/contributors).
+## Requisitos cubiertos
 
-You can find other templates and resources like this at the [school's GitHub page](https://github.com/4geeksacademy/).
+- Header con navegación por anclas, hero, historia e integrantes, trayectoria, conciertos y aviso de tributo en el footer.
+- Composición editorial original, fondo oscuro y tonos marfil/rojo; maquetación flexible adaptable a móvil.
+- HTML semántico, un `h1`, jerarquía de encabezados, `lang="es"`, metadatos SEO, enlace para saltar al contenido, foco visible y navegación por teclado.
+- Datos Schema.org `MusicGroup` coherentes con los datos de la página.
+- Sin JavaScript ejecutable, frameworks, Bootstrap, Tailwind, formularios ficticios ni recursos gráficos locales inexistentes.
+- Respeto a `prefers-reduced-motion`.
+
+## Rendimiento
+
+El objetivo de PageSpeed es **80 puntos o más**. La medición real queda pendiente hasta publicar el sitio; no se declara ningún resultado de Lighthouse/PageSpeed.
