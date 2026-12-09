@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">GNR</title>
+  <rect width="64" height="64" rx="12" fill="#171513"/>
+  <path d="M8 48V16h8l8 18V16h8v32h-8l-8-18v18z" fill="#eee7d9"/>
+  <path d="M36 16h20v7H44v5h11v7H44v6h13v7H36z" fill="#e15b42"/>
+</svg>
