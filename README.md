@@ -31,6 +31,19 @@ No se utilizan fotografías, portadas de álbumes ni imágenes externas. La comp
 - Sin JavaScript ejecutable, frameworks, Bootstrap, Tailwind, formularios ficticios ni recursos gráficos locales inexistentes.
 - Respeto a `prefers-reduced-motion`.
 
-## Rendimiento
+## Sitio publicado
 
-El objetivo de PageSpeed es **80 puntos o más**. La medición real queda pendiente hasta publicar el sitio; no se declara ningún resultado de Lighthouse/PageSpeed.
+https://4geeksacademy.github.io/mariana-sol-isaac-contreras/
+
+## PageSpeed Insights
+
+Evaluación móvil del 9 de diciembre de 2026:
+
+| Categoría | Puntuación |
+|---|---:|
+| Rendimiento | 99 |
+| Accesibilidad | 100 |
+| Buenas prácticas | 100 |
+| SEO | 100 |
+
+![Resultado de PageSpeed móvil](pagespeed-result.png)
